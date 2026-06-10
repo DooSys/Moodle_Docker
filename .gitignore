@@ -1,0 +1,38 @@
+# Environnements / secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+secrets/
+credentials/
+auth/
+
+# Backups / dumps
+*.sql
+*.sql.gz
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+backup/
+backups/
+dump/
+dumps/
+
+# Données Moodle
+moodledata/
+data/
+volume/
+volumes/
+
+# Logs
+*.log
+logs/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
